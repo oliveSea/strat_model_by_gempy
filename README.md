@@ -1,0 +1,1 @@
+# strat_model_by_gempy
